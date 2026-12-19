@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Bootstrap 5</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a href="#" class="navbar-brand">MilerDev</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="navbarDropdownMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown Link</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenu">
+                            <li><a href="#" class="dropdown-item">Menu 1</a></li>
+                            <li><a href="#" class="dropdown-item">Menu 2</a></li>
+                            <li><a href="#" class="dropdown-item">Menu 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-3">
+        <div class="alert alert-primary">A simple alert with bootstrap 5</div>
+        <div class="alert alert-secondary">A simple alert with bootstrap 5</div>
+        <div class="alert alert-success">A simple alert with bootstrap 5</div>
+        <div class="alert alert-light">
+            A simple alert with bootstrap 5 <a href="#" class="alert-link">Click me</a>
+        </div>
+        <div class="alert alert-dark">
+            A simple alert with bootstrap 5 <a href="#" class="alert-link">Click me</a>
+        </div>
+
+        <div class="alert alert-success">
+            <h4 class="alert-heading">Well done!</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro quaerat delectus fugiat voluptatum fugit. Rerum nesciunt illum architecto fugiat et.</p>
+            <hr>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, pariatur?</p>
+        </div>
+
+        <h1>Example heading <span class="badge bg-secondary">New</span></h1>
+        <h2>Example heading <span class="badge bg-primary">New</span></h2>
+        <h3>Example heading <span class="badge bg-success">New</span></h3>
+        <h4>Example heading <span class="badge bg-danger">New</span></h4>
+        <h5>Example heading <span class="badge bg-warning">New</span></h5>
+        <h6>Example heading <span class="badge bg-info">New</span></h6>
+
+        <h1>Example heading <span class="badge rounded-pill bg-secondary">New</span></h1>
+        <h2>Example heading <span class="badge rounded-pill bg-primary">New</span></h2>
+        <h3>Example heading <span class="badge rounded-pill bg-success">New</span></h3>
+        <h4>Example heading <span class="badge rounded-pill bg-danger">New</span></h4>
+        <h5>Example heading <span class="badge rounded-pill bg-warning">New</span></h5>
+        <h6>Example heading <span class="badge rounded-pill bg-info">New</span></h6>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item active" aria-current="page">Home</li>
+            </ol>
+        </nav>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">About</li>
+            </ol>
+        </nav>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">About</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Services</li>
+            </ol>
+        </nav>
+
+        <div class="mb-2">
+            <button type="button" class="btn btn-primary">Button</button>
+            <button type="button" class="btn btn-success">Button</button>
+            <button type="button" class="btn btn-info">Button</button>
+            <button type="button" class="btn btn-warning">Button</button>
+            <button type="button" class="btn btn-danger">Button</button>
+            <button type="button" class="btn btn-secondary">Button</button>
+            <button type="button" class="btn btn-dark">Button</button>
+        </div>
+
+        <div class="mb-2">
+            <button type="button" class="btn btn-outline-primary" disabled>Button</button>
+            <button type="button" class="btn btn-outline-success" disabled>Button</button>
+            <button type="button" class="btn btn-outline-info">Button</button>
+            <button type="button" class="btn btn-outline-warning">Button</button>
+            <button type="button" class="btn btn-outline-danger">Button</button>
+            <button type="button" class="btn btn-outline-secondary">Button</button>
+            <button type="button" class="btn btn-outline-dark">Button</button>
+        </div>
+
+        <div class="d-grid gap-2 mb-2">
+            <button type="button" class="btn btn-outline-dark">Button</button>
+        </div>
+
+        <div class="btn-group mb-2">
+            <button type="button" class="btn btn-outline-info">Button</button>
+            <button type="button" class="btn btn-outline-warning">Button</button>
+            <button type="button" class="btn btn-outline-danger">Button</button>
+        </div>
+
+        <div class="btn-group mb-3">
+            <button type="button" class="btn btn-danger">Button</button>
+            <button type="button" class="btn btn-secondary">Button</button>
+            <button type="button" class="btn btn-dark">Button</button>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-sm-6 col-md-3 mb-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Heading</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente repellat quis omnis suscipit tempora mollitia at ullam deserunt libero ea?</p>
+                        <a href="#" class="btn btn-primary">Learn more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 mb-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Heading</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente repellat quis omnis suscipit tempora mollitia at ullam deserunt libero ea?</p>
+                        <a href="#" class="btn btn-primary">Learn more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 mb-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Heading</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente repellat quis omnis suscipit tempora mollitia at ullam deserunt libero ea?</p>
+                        <a href="#" class="btn btn-primary">Learn more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 mb-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Heading</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente repellat quis omnis suscipit tempora mollitia at ullam deserunt libero ea?</p>
+                        <a href="#" class="btn btn-primary">Learn more</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="carouselExample" style="max-height: 500px; overflow: hidden;" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <ul class="nav nav-pills nav-fill mb-5">
+            <li class="nav-item">
+                <a href="#" class="nav-link active" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle CDN (รวม Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
